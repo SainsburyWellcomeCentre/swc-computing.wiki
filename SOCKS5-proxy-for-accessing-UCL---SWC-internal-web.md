@@ -13,7 +13,7 @@ One bonus of using a SOCKS proxy is that you can run two browsers (e.g. firefox 
 
 ```
 
-~ via ஃ v1.7.1
+~ 
 ❯ cd .ssh
 
 ~/.ssh
