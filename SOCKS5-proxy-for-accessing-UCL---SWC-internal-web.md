@@ -38,10 +38,10 @@ The key's randomart image is:
 swcuser@ssh.swc.ucl.ac.uk's password:
 
 Number of key(s) added:        1
-
+```
 Now try logging into the machine, with:   "ssh 'swcuser@ssh.swc.ucl.ac.uk'"
 and check to make sure that only the key(s) you wanted were added.
-```
+
 
 Now edit `~/.ssh.config` to add this:
 
